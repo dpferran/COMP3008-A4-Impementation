@@ -24,7 +24,11 @@ export function search_product() {
 
     product_element.innerHTML = `
         <h3>${product.name}</h3>
-        <p>${product.brand} * ${product.concentration} * ${product.year}</p>
+        <div class="product-details">
+            <span class="brand">${product.brand}</span>
+            <span class="concentration">${product.concentration}</span>
+            <span class="year">${product.year}</span>
+        </div>
     `;
 
     product_element.addEventListener("click", function() {
