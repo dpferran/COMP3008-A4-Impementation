@@ -520,3 +520,33 @@ html, body {
     color: rgb(2, 110, 120);
     font-size: 13px;
 }
+
+.product-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.product-details span {
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.brand {
+    background-color: #E8EEF8;
+    color: #345B91;
+}
+
+.concentration {
+    background-color: #E5F2EC;
+    color: #286747;
+}
+
+.year {
+    background-color: #F5EDE1;
+    color: #8A6234;
+}
+
