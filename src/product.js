@@ -131,8 +131,12 @@ function display_similar(product) {
         similar_row.innerHTML += `
             <a class="similar-card" href="/product.html?id=${similar_product.id}&from=similar">
                 <div class="similar-image"></div>
-                <h3>${similar_product.name}</h3>
-                <p>${similar_product.brand} · ${similar_product.edition} · ${similar_product.year}</p>
+                <h3>${product.name}</h3>
+                <div class="product-details">
+                    <span class="brand">${product.brand}</span>
+                    <span class="concentration">${product.concentration}</span>
+                    <span class="year">${product.year}</span>
+                </div>
                 <span class="similar-reason">${similar.reason}</span>
             </a>
         `;

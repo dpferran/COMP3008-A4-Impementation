@@ -370,6 +370,14 @@ html, body {
     font-size: 13px;
 }
 
+.card-desc span {
+    font-weight: bold;
+}
+
+#accords {
+    margin-bottom: 35px;
+}
+
 .accord-row {
     display: flex;
     align-items: center;
@@ -515,6 +523,7 @@ html, body {
 .similar-reason {
     display: inline-block;
     padding: 6px 10px;
+    margin-top: 6px;
     border-radius: 6px;
     background-color: rgb(220, 238, 238);
     color: rgb(2, 110, 120);
