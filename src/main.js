@@ -19,12 +19,19 @@ export function search_product() {
   ).slice(0, 5);
 
   results.forEach(product => {
-      results_container.innerHTML += `
-          <div class="product">
-            <a href="/product.html?id=${product.id}">${product.name}</a>
-            <p>${product.brand} * ${product.concentration} * ${product.year}</p>
-          </div>
-      `;
+    const product_element = document.createElement("div");
+    product_element.classList.add("product");
+
+    product_element.innerHTML = `
+        <h3>${product.name}</h3>
+        <p>${product.brand} * ${product.concentration} * ${product.year}</p>
+    `;
+
+    product_element.addEventListener("click", function() {
+        window.location.href = `/product.html?id=${product.id}`;
+    });
+
+    results_container.appendChild(product_element);
   });
 }
 
